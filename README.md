@@ -1,6 +1,6 @@
 # Учебный курс — MVP для GitHub Pages
 
-Первая версия сайта с главной страницей, обзором Module 0 и демонстрационным уроком. Сайт работает на чистых HTML, CSS и JavaScript: сборка и установка зависимостей не нужны.
+Первая версия сайта курса Software Engineering through Go с главной страницей, обзором Module 0 и полноценным интерактивным Lesson 0.1. Сайт работает на чистых HTML, CSS и JavaScript: сборка и установка зависимостей не нужны.
 
 **Сайт:** [serdyuchenko.com/education-course](https://serdyuchenko.com/education-course/)
 
@@ -21,7 +21,7 @@
 ├── index.html                 # главная
 ├── module-0/
 │   ├── index.html             # программа модуля
-│   └── lesson-01.html         # демонстрационный урок
+│   └── lesson-01.html         # Lesson 0.1 «Компьютер не догадывается»
 ├── assets/
 │   ├── css/styles.css         # дизайн сайта
 │   └── js/app.js              # прогресс и мобильное меню

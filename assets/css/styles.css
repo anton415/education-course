@@ -1259,6 +1259,712 @@ h3 {
   background: var(--surface);
 }
 
+/* Interactive lesson */
+
+.goal-note {
+  margin: 22px 0 0;
+  padding-top: 18px;
+  color: var(--ink-soft);
+  border-top: 1px solid rgba(23, 63, 53, 0.15);
+  font-size: 12px;
+}
+
+.lesson-quote {
+  margin: 28px 0;
+  padding: 24px 28px;
+  color: var(--green);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--yellow);
+  border-radius: 0 var(--radius-medium) var(--radius-medium) 0;
+  font-family: var(--font-display);
+  font-size: 23px;
+  line-height: 1.5;
+}
+
+.lesson-quote.is-precise {
+  border-left-color: var(--green-bright);
+  background: var(--mint);
+}
+
+.callout-key {
+  border-color: #a9c7b3;
+  background: var(--mint);
+}
+
+.callout-key .callout-mark {
+  color: var(--surface);
+  background: var(--green);
+}
+
+.code-sample,
+.ai-prompt-card pre {
+  margin: 30px 0;
+  padding: 25px;
+  overflow-x: auto;
+  color: #e9f2ed;
+  background: #142720;
+  border: 1px solid #29463d;
+  border-radius: var(--radius-medium);
+  font: 14px/1.75 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  white-space: pre-wrap;
+}
+
+.prose-list,
+.plain-list {
+  margin: 24px 0 30px;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+  color: #2f3a36;
+  font-size: 16px;
+  list-style: none;
+}
+
+.prose-list li,
+.plain-list li {
+  position: relative;
+  padding-left: 28px;
+}
+
+.prose-list li::before,
+.plain-list li::before {
+  content: "";
+  position: absolute;
+  top: 0.67em;
+  left: 3px;
+  width: 7px;
+  height: 7px;
+  background: var(--green-bright);
+  border-radius: 50%;
+}
+
+.prose-list.ordered {
+  counter-reset: prose-steps;
+}
+
+.prose-list.ordered li {
+  counter-increment: prose-steps;
+}
+
+.prose-list.ordered li::before {
+  content: counter(prose-steps);
+  top: 1px;
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  color: var(--surface);
+  background: var(--green);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.concept-card {
+  margin-top: 38px;
+  padding: 30px;
+  color: var(--surface);
+  background: var(--green);
+  border-radius: var(--radius-medium);
+}
+
+.concept-card .small-label {
+  color: var(--lime);
+}
+
+.concept-card h3 {
+  margin-bottom: 20px;
+  font-size: 23px;
+}
+
+.concept-card .plain-list,
+.concept-card .plain-list li,
+.concept-card p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.concept-card .plain-list li::before {
+  background: var(--lime);
+}
+
+.concept-card p:last-child {
+  margin: 24px 0 0;
+  color: var(--surface);
+}
+
+.exercise-card,
+.reflection-card,
+.ai-prompt-card {
+  margin: 35px 0;
+  padding: 30px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-medium);
+  box-shadow: var(--shadow-small);
+}
+
+.exercise-card {
+  transition: border-color 180ms ease, background 180ms ease;
+}
+
+.exercise-card.is-complete,
+.exercise-card[data-state="complete"] {
+  border-color: #8eb59d;
+  background: #f2f8f3;
+}
+
+.exercise-head,
+.ai-prompt-head {
+  margin-bottom: 24px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.exercise-head h3,
+.ai-prompt-head h3 {
+  margin: 0;
+  font-size: 23px;
+}
+
+.activity-state {
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  color: var(--ink-soft);
+  border: 1px solid var(--line-dark);
+  border-radius: 99px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.is-complete .activity-state,
+[data-state="complete"] .activity-state {
+  color: var(--green);
+  border-color: #8eb59d;
+  background: var(--mint);
+}
+
+.exercise-card textarea,
+.exercise-card input[type="text"],
+.exercise-card input[type="number"],
+.reflection-card textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 13px 14px;
+  color: var(--ink);
+  background: #fbfcf9;
+  border: 1px solid var(--line-dark);
+  border-radius: 10px;
+  outline: none;
+  resize: vertical;
+}
+
+.exercise-card textarea,
+.reflection-card textarea {
+  margin-bottom: 18px;
+  line-height: 1.55;
+}
+
+.exercise-card textarea:focus,
+.exercise-card input:focus,
+.reflection-card textarea:focus {
+  border-color: var(--green-bright);
+  box-shadow: 0 0 0 3px rgba(46, 114, 95, 0.13);
+}
+
+.field-label,
+.reflection-card > label {
+  margin-bottom: 9px;
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.exercise-feedback {
+  min-height: 0;
+  margin: 15px 0 0;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.exercise-feedback:empty {
+  display: none;
+}
+
+.exercise-feedback.is-success {
+  color: #225d43;
+}
+
+.exercise-feedback.is-success::before {
+  content: "✓ ";
+}
+
+.exercise-feedback.is-error {
+  color: var(--danger);
+}
+
+.exercise-feedback.is-error::before {
+  content: "↻ ";
+}
+
+.exercise-feedback.is-info {
+  color: #4a5c55;
+}
+
+.ordering-list {
+  margin: 0 0 22px;
+  padding: 0;
+  display: grid;
+  gap: 9px;
+  list-style: none;
+}
+
+.ordering-list li {
+  min-height: 58px;
+  padding: 10px 11px 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: #f3f5ef;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.ordering-list li strong {
+  margin-right: 8px;
+  color: var(--green-bright);
+}
+
+.order-controls {
+  display: flex;
+  gap: 5px;
+}
+
+.order-controls button {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-dark);
+  background: var(--surface);
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.order-controls button:hover:not(:disabled) {
+  color: var(--surface);
+  border-color: var(--green);
+  background: var(--green);
+}
+
+.order-controls button:disabled,
+.exercise-card button:disabled,
+.completion-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  transform: none;
+}
+
+.hint-stack {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.hint-button {
+  padding: 7px 0;
+  color: var(--green-bright);
+  border: 0;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hint-stack p {
+  margin: 11px 0 0;
+  padding: 12px 14px;
+  color: #5f512e;
+  background: #fff5d8;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.self-check {
+  margin-top: 20px;
+  padding: 20px;
+  background: #eef1ea;
+  border-radius: 12px;
+}
+
+.self-check p {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.self-check label,
+.choice-exercise fieldset label {
+  min-height: 44px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--ink-soft);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.self-check label + label,
+.choice-exercise fieldset label + label {
+  margin-top: 7px;
+}
+
+.self-check input,
+.choice-exercise input {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  margin: 1px 0 0;
+  accent-color: var(--green-bright);
+}
+
+.self-check .button {
+  margin-top: 16px;
+}
+
+.solution-note {
+  margin: 16px 0 0 !important;
+  color: var(--ink-soft);
+  font-size: 12px !important;
+}
+
+.choice-exercise fieldset,
+.quiz-card fieldset {
+  margin: 0 0 20px;
+  padding: 0;
+  border: 0;
+}
+
+.choice-exercise legend,
+.quiz-card legend {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.compare-grid {
+  margin-block: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.compare-card {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-medium);
+}
+
+.compare-card.is-vague {
+  background: #f7ebe5;
+  border-color: #e4c2b5;
+}
+
+.compare-card.is-precise {
+  background: var(--mint);
+  border-color: #a9c7b3;
+}
+
+.compare-card h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.compare-card p:last-child,
+.compare-card .plain-list {
+  margin-bottom: 0;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.compact-list {
+  gap: 6px;
+}
+
+.teaching-note,
+.support-note {
+  margin-top: 22px;
+  padding: 17px 18px;
+  color: #5f512e;
+  background: #fff5d8;
+  border-left: 4px solid var(--yellow);
+  border-radius: 0 10px 10px 0;
+  font-size: 13px;
+}
+
+.number-fields {
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.number-fields label {
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.number-fields input {
+  margin-top: 6px;
+}
+
+.achievement-list {
+  margin: 30px 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  list-style: none;
+}
+
+.achievement-list li {
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  font-size: 13px;
+}
+
+.achievement-list span {
+  width: 29px;
+  height: 29px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  color: var(--surface);
+  background: var(--green);
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.ai-prompt-card {
+  color: var(--surface);
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.ai-prompt-card .small-label {
+  color: var(--lime);
+}
+
+.ai-prompt-card .button-secondary {
+  color: var(--surface);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.ai-prompt-card .button-secondary:hover {
+  color: var(--ink);
+}
+
+.ai-prompt-card pre {
+  max-height: 520px;
+  margin-bottom: 0;
+  color: #e9f2ed;
+  background: #10211b;
+  border-color: #315246;
+  font-size: 12px;
+}
+
+.ai-prompt-card .exercise-feedback.is-success,
+.ai-prompt-card .privacy-note {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.align-left {
+  text-align: left;
+}
+
+.quiz-card fieldset {
+  position: relative;
+  padding: 20px;
+  background: #f6f7f3;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+}
+
+.quiz-card fieldset.is-correct {
+  border-color: #8eb59d;
+  background: #eef7f0;
+}
+
+.quiz-card fieldset.is-incorrect {
+  border-color: #d8a794;
+  background: #fff5f0;
+}
+
+.quiz-card fieldset.is-correct::after,
+.quiz-card fieldset.is-incorrect::after {
+  margin-top: 10px;
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.quiz-card fieldset.is-correct::after {
+  content: "✓ Верно";
+  color: #225d43;
+}
+
+.quiz-card fieldset.is-incorrect::after {
+  content: "↻ Проверь ещё раз";
+  color: var(--danger);
+}
+
+.quiz-card fieldset label {
+  min-height: 40px;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.quiz-card fieldset label + label {
+  margin-top: 7px;
+}
+
+.quiz-card input {
+  margin-top: 3px;
+  accent-color: var(--green-bright);
+}
+
+.checkpoint-step {
+  padding-block: 22px;
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.checkpoint-step > span {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: var(--surface);
+  background: var(--green);
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.checkpoint-step > label {
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.checkpoint-step textarea {
+  margin-top: 10px;
+}
+
+.three-fields {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.checkpoint-criteria {
+  margin-top: 24px;
+  padding: 20px;
+  background: #eef1ea;
+  border-radius: 12px;
+}
+
+.two-columns {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 0;
+  font-size: 12px;
+}
+
+.reflection-card {
+  display: grid;
+  gap: 20px;
+}
+
+.reflection-card > label {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.reflection-card textarea {
+  margin: 9px 0 0;
+  font-weight: 400;
+}
+
+.lesson-complete-panel {
+  margin-top: 20px;
+  padding: 34px;
+  color: var(--surface);
+  background: var(--green);
+  border-radius: var(--radius-medium);
+}
+
+.lesson-complete-panel .small-label {
+  color: var(--lime);
+}
+
+.lesson-complete-panel h2 {
+  margin-bottom: 14px;
+  font-size: 38px;
+}
+
+.lesson-complete-panel > p {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.lesson-complete-panel .check-list li::before {
+  background: var(--lime);
+}
+
+.lesson-next > div {
+  padding: 23px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border: 1px dashed var(--line-dark);
+  border-radius: var(--radius-medium);
+}
+
+.lesson-next.is-locked {
+  opacity: 0.65;
+}
+
+.sidebar-progress-detailed {
+  display: block;
+}
+
+.sidebar-progress-detailed > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.sidebar-progress-detailed .progress {
+  display: block;
+}
+
 /* 404 */
 
 .not-found {
@@ -1583,6 +2289,83 @@ h3 {
 
   .not-found-card {
     padding: 42px 24px;
+  }
+}
+
+@media (max-width: 720px) {
+  .lesson-header .brand > span:last-child {
+    display: none;
+  }
+
+  .lesson-quote {
+    padding: 20px;
+    font-size: 20px;
+  }
+
+  .exercise-card,
+  .reflection-card,
+  .ai-prompt-card {
+    padding: 21px;
+  }
+
+  .exercise-head,
+  .ai-prompt-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .activity-state {
+    align-self: flex-start;
+  }
+
+  .ordering-list li {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .order-controls {
+    align-self: stretch;
+  }
+
+  .order-controls button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .compare-grid,
+  .achievement-list,
+  .number-fields,
+  .three-fields,
+  .two-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-prompt-head .button,
+  .exercise-card > .button {
+    width: 100%;
+  }
+
+  .ai-prompt-card pre {
+    max-height: 430px;
+    font-size: 11px;
+  }
+
+  .checkpoint-step {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .checkpoint-step > span {
+    width: 32px;
+    height: 32px;
+  }
+
+  .lesson-complete-panel {
+    padding: 25px;
+  }
+
+  .lesson-complete-panel h2 {
+    font-size: 31px;
   }
 }
 

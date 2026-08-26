@@ -5,27 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Демонстрационный урок Module 0 учебного курса."
+      content="Lesson 0.1 — учимся превращать человеческую задачу в точную последовательность действий для компьютера."
     />
     <meta name="theme-color" content="#173f35" />
-    <title>Демонстрационный урок · Module 0</title>
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Компьютер не догадывается · Lesson 0.1" />
+    <meta
+      property="og:description"
+      content="Первый урок Software Engineering through Go: точные инструкции, алгоритмы и неоднозначные требования."
+    />
+    <meta property="og:url" content="https://serdyuchenko.com/education-course/module-0/lesson-01.html" />
+    <meta property="og:image" content="https://serdyuchenko.com/education-course/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Компьютер не догадывается · Lesson 0.1" />
+    <meta name="twitter:description" content="Точные инструкции, алгоритмы и неоднозначные требования." />
+    <meta name="twitter:image" content="https://serdyuchenko.com/education-course/assets/og.png" />
+    <title>Компьютер не догадывается · Lesson 0.1</title>
     <link rel="stylesheet" href="../assets/css/styles.css" />
     <script src="../assets/js/app.js" defer></script>
+    <script src="../assets/js/lesson.js" defer></script>
   </head>
-  <body class="lesson-body">
-    <div class="reading-progress" aria-hidden="true">
-      <span data-reading-progress></span>
-    </div>
+  <body class="lesson-body" data-lesson-required-total="12">
+    <div class="reading-progress" aria-hidden="true"><span data-reading-progress></span></div>
     <a class="skip-link" href="#lesson-content">Перейти к уроку</a>
 
     <header class="site-header lesson-header">
       <div class="shell header-inner">
-        <a class="brand" href="../" aria-label="Учебный курс — главная">
+        <a class="brand" href="../" aria-label="Software Engineering through Go — главная">
           <span class="brand-mark" aria-hidden="true">0→</span>
-          <span>Учебный курс</span>
+          <span>Software Engineering through Go</span>
         </a>
         <div class="lesson-header-actions">
-          <span class="lesson-position">Module 0 · Урок 1 из 1</span>
+          <span class="lesson-position">Module 0 · Lesson 0.1</span>
           <a class="close-lesson" href="./" aria-label="Закрыть урок и вернуться к модулю">×</a>
         </div>
       </div>
@@ -39,126 +50,323 @@
         <ol class="sidebar-lessons">
           <li class="is-current">
             <a href="lesson-01.html" aria-current="page">
-              <span aria-hidden="true">01</span>
-              <span>Демонстрационный урок</span>
+              <span aria-hidden="true">0.1</span>
+              <span>Компьютер не догадывается</span>
             </a>
           </li>
         </ol>
-        <div class="sidebar-progress">
-          <span>Прогресс</span>
-          <strong data-progress-value>0%</strong>
-          <div class="progress" aria-label="Прогресс Module 0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-progress-bar>
-            <span class="progress-fill" data-progress-fill></span>
+        <div class="sidebar-progress sidebar-progress-detailed">
+          <div><span>Прогресс урока</span><strong data-activity-progress>0 из 12</strong></div>
+          <div class="progress" aria-label="Прогресс обязательных заданий" role="progressbar" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" data-activity-progress-bar>
+            <span class="progress-fill" data-activity-progress-fill></span>
           </div>
         </div>
       </aside>
 
       <article class="lesson-article">
         <nav class="breadcrumbs" aria-label="Хлебные крошки">
-          <a href="../">Главная</a>
-          <span aria-hidden="true">/</span>
-          <a href="./">Module 0</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Урок 1</span>
+          <a href="../">Главная</a><span aria-hidden="true">/</span>
+          <a href="./">Module 0</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Lesson 0.1</span>
         </nav>
 
         <header class="article-header">
           <div class="article-meta">
-            <span class="pill pill-accent">Демо-урок</span>
-            <span>5 минут</span>
+            <span class="pill pill-accent">Lesson 0.1</span><span>≈ 25 минут</span><span>Без кода</span>
           </div>
-          <h1>Демонстрационный урок</h1>
-          <p>
-            Эта страница показывает будущий формат курса: короткие смысловые
-            блоки, заметки, практика и понятный следующий шаг.
-          </p>
+          <h1>Компьютер не догадывается</h1>
+          <p>Первый навык программиста появляется ещё до кода: простую человеческую задачу нужно превратить в точную последовательность действий.</p>
         </header>
 
         <section class="learning-goals" aria-labelledby="goals-title">
           <p class="small-label">После урока</p>
-          <h2 id="goals-title">Вы увидите, как работает платформа</h2>
+          <h2 id="goals-title">Вы сможете объяснить задачу без догадок</h2>
           <ul class="check-list">
-            <li>как выглядит основной текст урока;</li>
-            <li>где размещаются заметки и небольшие задания;</li>
-            <li>как сохраняется отметка о завершении.</li>
+            <li>описать простой алгоритм последовательностью шагов;</li>
+            <li>заметить неоднозначную инструкцию;</li>
+            <li>уточнить расплывчатое требование;</li>
+            <li>спроектировать расчёт остатка денег.</li>
           </ul>
+          <p class="goal-note">Редактор кода, терминал, Go и Git в этом уроке не понадобятся.</p>
         </section>
 
-        <section class="prose-section" aria-labelledby="format-title">
-          <p class="section-number">01</p>
-          <h2 id="format-title">Один экран — одна понятная задача</h2>
-          <p>
-            Уроки лучше воспринимаются, когда текст не конкурирует с
-            интерфейсом. Поэтому центральная колонка остаётся спокойной, а
-            навигация по модулю всегда находится рядом.
-          </p>
-          <p>
-            В реальном уроке здесь будет ваш материал: объяснения, примеры,
-            изображения, ссылки и упражнения. Дизайн уже поддерживает длинные
-            тексты и небольшие смысловые блоки.
-          </p>
-          <aside class="callout">
-            <span class="callout-mark" aria-hidden="true">!</span>
-            <div>
-              <h3>Важно</h3>
-              <p>
-                Текущий текст демонстрационный. Он не заменяет содержание
-                Module 0 и будет удалён при переносе ваших материалов.
-              </p>
-            </div>
+        <section class="prose-section lesson-opening" aria-labelledby="why-title">
+          <p class="section-number">Введение</p>
+          <h2 id="why-title">Зачем нужен этот урок</h2>
+          <p>Представь, что ты просишь человека:</p>
+          <blockquote class="lesson-quote">Посчитай, сколько денег у меня осталось.</blockquote>
+          <p>Другой человек может догадаться: нужно узнать, сколько денег было сначала, сколько было потрачено, а затем вычесть расходы.</p>
+          <p>Компьютер так не умеет. Он не понимает, чего ты «примерно хотел», и выполняет только действия, описанные достаточно точно.</p>
+          <aside class="callout callout-key">
+            <span class="callout-mark" aria-hidden="true">→</span>
+            <div><h3>Главный навык урока</h3><p>Превращать задачу в точную последовательность действий.</p></div>
           </aside>
         </section>
 
-        <section class="prose-section" aria-labelledby="pace-title">
+        <section class="prose-section" aria-labelledby="human-title">
+          <p class="section-number">01</p>
+          <h2 id="human-title">Человек может догадаться</h2>
+          <p>У тебя было 100 000 ₽ дохода и 30 000 ₽ расходов.</p>
+          <p>На вопрос «Сколько денег осталось?» человек почти наверняка ответит: 70 000 ₽.</p>
+          <p>Он автоматически понял скрытые шаги:</p>
+          <ol class="prose-list ordered">
+            <li>взять доход;</li><li>взять расходы;</li><li>вычесть расходы из дохода;</li><li>сообщить результат.</li>
+          </ol>
+          <p>Компьютеру эти шаги нужно указать явно:</p>
+          <pre class="code-sample" aria-label="Точное описание расчёта"><code>доход = 100000
+расход = 30000
+остаток = доход - расход
+показать остаток</code></pre>
+          <p>Это пока не Go, а просто более точное описание решения.</p>
+          <aside class="concept-card">
+            <p class="small-label">Главное наблюдение</p>
+            <h3>Компьютер быстро выполняет инструкции, но не знает:</h3>
+            <ul class="plain-list">
+              <li>чего ты хотел добиться;</li><li>что ты забыл указать;</li><li>что кажется человеку очевидным;</li><li>что означает «примерно», «много», «мало» или «нормально».</li>
+            </ul>
+            <p><strong>Задача программиста — убрать неоднозначность.</strong></p>
+          </aside>
+        </section>
+
+        <section class="prose-section" aria-labelledby="algorithm-title">
           <p class="section-number">02</p>
-          <h2 id="pace-title">Прогресс остаётся с вами</h2>
-          <p>
-            В конце каждого урока находится кнопка завершения. После нажатия
-            главная и страница модуля обновят прогресс автоматически.
-          </p>
-          <div class="example-card">
-            <p class="small-label">Мини-практика</p>
-            <h3>Проверьте механику</h3>
-            <p>
-              Нажмите «Завершить урок» ниже, вернитесь на страницу модуля и
-              посмотрите, как изменился статус.
-            </p>
+          <h2 id="algorithm-title">Что такое алгоритм</h2>
+          <p>Последовательность действий, которая приводит от исходных данных к результату, называется <strong>алгоритмом</strong>.</p>
+          <pre class="code-sample" aria-label="Алгоритм расчёта остатка"><code>1. Взять доход.
+2. Взять расход.
+3. Вычесть расход из дохода.
+4. Показать результат.</code></pre>
+          <p>Алгоритм не обязан быть написан на языке программирования. Сначала его можно описать обычными словами. Если решение непонятно словами, написание кода обычно не исправит проблему.</p>
+        </section>
+
+        <section class="prose-section" aria-labelledby="discount-title">
+          <p class="section-number">03 · Действие</p>
+          <h2 id="discount-title">Цена после скидки</h2>
+          <p>Цена товара — 2 500 ₽, скидка — 500 ₽. Расположи действия в правильном порядке.</p>
+          <form class="exercise-card" data-ordering-exercise data-activity-id="order-discount" data-correct-order="D,B,C,A">
+            <div class="exercise-head"><div><p class="small-label">Ordering exercise</p><h3>Собери алгоритм</h3></div><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <ol class="ordering-list" data-ordering-list>
+              <li data-order-id="A"><span><strong>A</strong> Показать итоговую цену</span><span class="order-controls"><button type="button" data-move="up" aria-label="Поднять действие A">↑</button><button type="button" data-move="down" aria-label="Опустить действие A">↓</button></span></li>
+              <li data-order-id="B"><span><strong>B</strong> Взять размер скидки</span><span class="order-controls"><button type="button" data-move="up" aria-label="Поднять действие B">↑</button><button type="button" data-move="down" aria-label="Опустить действие B">↓</button></span></li>
+              <li data-order-id="C"><span><strong>C</strong> Вычесть скидку из цены</span><span class="order-controls"><button type="button" data-move="up" aria-label="Поднять действие C">↑</button><button type="button" data-move="down" aria-label="Опустить действие C">↓</button></span></li>
+              <li data-order-id="D"><span><strong>D</strong> Взять цену товара</span><span class="order-controls"><button type="button" data-move="up" aria-label="Поднять действие D">↑</button><button type="button" data-move="down" aria-label="Опустить действие D">↓</button></span></li>
+            </ol>
+            <div class="exercise-actions"><button class="button button-primary" type="submit">Проверить порядок</button></div>
+            <p class="exercise-feedback" data-feedback aria-live="polite"></p>
+            <div class="hint-stack" data-hint-stack><button class="hint-button" type="button" data-show-hint>Показать подсказку</button><p data-hint hidden>Какие данные нужны для вычисления итоговой цены?</p><p data-hint hidden>Сначала получи оба числа, затем выполни действие над ними.</p></div>
+          </form>
+        </section>
+
+        <section class="prose-section" aria-labelledby="own-algorithm-title">
+          <p class="section-number">04 · Действие</p>
+          <h2 id="own-algorithm-title">Теперь опиши алгоритм сам</h2>
+          <p>Зарплата — 100 000 ₽, аренда — 30 000 ₽, продукты — 15 000 ₽. Опиши, как определить остаток денег.</p>
+          <form class="exercise-card" data-open-exercise data-activity-id="algorithm-balance" data-min-length="45">
+            <div class="exercise-head"><div><p class="small-label">Свободный ответ</p><h3>Запиши шаги алгоритма</h3></div><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <label class="field-label" for="balance-algorithm">Один шаг — одна строка</label>
+            <textarea id="balance-algorithm" rows="7" placeholder="1. Взять зарплату…" data-save-field></textarea>
+            <button class="button button-primary" type="submit">Проверить по критериям</button>
+            <p class="exercise-feedback" data-feedback aria-live="polite"></p>
+            <div class="self-check" data-self-check hidden>
+              <p><strong>Проверь свой ответ по смыслу:</strong></p>
+              <label><input type="checkbox" data-criterion /> Учтена зарплата</label><label><input type="checkbox" data-criterion /> Учтены аренда и продукты</label><label><input type="checkbox" data-criterion /> Расходы уменьшают доступные деньги</label><label><input type="checkbox" data-criterion /> Есть итоговый результат</label>
+              <button class="button button-secondary" type="button" data-confirm-self-check disabled>Подтвердить самопроверку</button>
+            </div>
+            <div class="hint-stack" data-hint-stack><button class="hint-button" type="button" data-show-hint>Показать подсказку</button><p data-hint hidden>Сначала перечисли все исходные данные.</p><p data-hint hidden>Можно сложить расходы, а затем вычесть их из зарплаты — или вычитать по одному.</p></div>
+          </form>
+          <aside class="callout"><span class="callout-mark" aria-hidden="true">i</span><div><h3>Несколько решений могут быть правильными</h3><p>Здесь проверяется смысл алгоритма, а не точное совпадение формулировок.</p></div></aside>
+        </section>
+
+        <section class="prose-section" aria-labelledby="little-title">
+          <p class="section-number">05</p>
+          <h2 id="little-title">Компьютер не понимает слово «мало»</h2>
+          <p>Рассмотрим требование:</p>
+          <blockquote class="lesson-quote">Если после расходов осталось мало денег, предупреди пользователя.</blockquote>
+          <p>Что означает «мало»? Для одного человека 10 000 ₽ — мало, для другого — нет. Компьютер не может выбрать значение самостоятельно.</p>
+          <p>Требование нужно уточнить:</p>
+          <blockquote class="lesson-quote is-precise">Если после расходов осталось меньше 10 000 ₽, показать предупреждение.</blockquote>
+          <pre class="code-sample" aria-label="Точное правило предупреждения"><code>если остаток меньше 10000
+    показать предупреждение</code></pre>
+          <p>Мы ещё не изучаем, как записать это условие на Go. Сейчас важна идея: программист замечает слова, понятные человеку интуитивно, но непонятные компьютеру.</p>
+        </section>
+
+        <section class="prose-section" aria-labelledby="ambiguity-title">
+          <p class="section-number">06 · Действие</p>
+          <h2 id="ambiguity-title">Найди неоднозначность</h2>
+          <form class="exercise-card choice-exercise" data-choice-exercise data-activity-id="ambiguity-expensive" data-correct="B" data-success="Верно. Нужно определить конкретный критерий, например цену выше 20 000 ₽." data-error="Найди слово, значение которого разные люди могут понимать по-разному.">
+            <div class="exercise-head"><div><p class="small-label">Exercise A</p><h3>«Если покупка дорогая, предупреди пользователя»</h3></div><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <fieldset><legend>Что здесь недостаточно точно?</legend><label><input type="radio" name="expensive" value="A" /> Не указана валюта</label><label><input type="radio" name="expensive" value="B" /> Не определено, что означает «дорогая»</label><label><input type="radio" name="expensive" value="C" /> Компьютер не умеет показывать предупреждения</label><label><input type="radio" name="expensive" value="D" /> Нужно знать имя пользователя</label></fieldset>
+            <button class="button button-primary" type="submit">Проверить ответ</button><p class="exercise-feedback" data-feedback aria-live="polite"></p>
+          </form>
+          <form class="exercise-card choice-exercise" data-choice-exercise data-activity-id="ambiguity-large" data-correct="C" data-success="Верно. Числовая граница превращает слово «крупный» в проверяемое правило." data-error="Ищи вариант, в котором есть конкретный и проверяемый критерий.">
+            <div class="exercise-head"><div><p class="small-label">Exercise B</p><h3>«Показывай пользователю крупные расходы»</h3></div><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <fieldset><legend>Как сделать требование точнее?</legend><label><input type="radio" name="large" value="A" /> Показывать расходы красивее</label><label><input type="radio" name="large" value="B" /> Показывать самые важные расходы</label><label><input type="radio" name="large" value="C" /> Показывать расходы больше 10 000 ₽</label><label><input type="radio" name="large" value="D" /> Использовать более умный алгоритм</label></fieldset>
+            <button class="button button-primary" type="submit">Проверить ответ</button><p class="exercise-feedback" data-feedback aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section class="prose-section" aria-labelledby="testable-title">
+          <p class="section-number">07</p><h2 id="testable-title">Хорошее требование можно проверить</h2>
+          <div class="compare-grid"><article class="compare-card is-vague"><p class="small-label">Вариант A</p><h3>Показывать большие расходы.</h3><p>Неясно, где проходит граница.</p></article><article class="compare-card is-precise"><p class="small-label">Вариант B</p><h3>Показывать расходы больше 10 000 ₽.</h3><p>5 000 ₽ — нет. 15 000 ₽ — да.</p></article></div>
+          <p>Для второго варианта можно проверить конкретные случаи и ответить: выполнено требование или нет? Позже это станет основой тестирования.</p>
+        </section>
+
+        <section class="prose-section" aria-labelledby="precision-title">
+          <p class="section-number">08 · Действие</p><h2 id="precision-title">Сделай требования точными</h2><p>Предложи более точную версию каждого требования. Единственного правильного текста здесь нет.</p>
+          <form class="exercise-card" data-open-exercise data-activity-id="precise-requirements" data-min-length="80">
+            <div class="exercise-head"><div><p class="small-label">Три требования</p><h3>Добавь проверяемые критерии</h3></div><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <label class="field-label" for="precision-answers">1. Если баланс плохой, показать предупреждение.<br />2. Если пользователь слишком много потратил на развлечения, предупредить его.<br />3. Показать последние операции.</label>
+            <textarea id="precision-answers" rows="10" placeholder="1. Если баланс меньше…&#10;2. Если расходы за месяц…&#10;3. Показать последние…" data-save-field></textarea>
+            <button class="button button-primary" type="submit">Проверить по критериям</button><p class="exercise-feedback" data-feedback aria-live="polite"></p>
+            <div class="self-check" data-self-check hidden><p><strong>Хороший ответ содержит:</strong></p><label><input type="checkbox" data-criterion /> Для баланса задана конкретная граница</label><label><input type="checkbox" data-criterion /> Для развлечений указаны сумма и период</label><label><input type="checkbox" data-criterion /> Для операций указано количество или период</label><button class="button button-secondary" type="button" data-confirm-self-check disabled>Подтвердить самопроверку</button></div>
+            <aside class="teaching-note">Иногда требование нельзя «исправить математически». Нужно принять решение или уточнить его у человека, который поставил задачу.</aside>
+          </form>
+        </section>
+
+        <section class="prose-section" aria-labelledby="do-not-guess-title">
+          <p class="section-number">09</p><h2 id="do-not-guess-title">Программист не должен угадывать требования</h2><p>Заказчик просит: «Сделайте крупные расходы заметнее».</p>
+          <div class="compare-grid engineering-compare"><article class="compare-card is-vague"><p class="small-label">Плохой подход</p><h3>«Наверное, это больше 5 000 ₽. Сделаю так».</h3><p>Программист сам выбрал одну из возможных трактовок.</p></article><article class="compare-card is-precise"><p class="small-label">Лучший подход</p><h3>Задать вопросы</h3><ul class="plain-list compact-list"><li>Что считается крупным расходом?</li><li>Есть ли фиксированная сумма?</li><li>Она одинакова для всех?</li></ul></article></div>
+          <p>Это не придирка. Если требование допускает несколько трактовок, можно реализовать не то поведение.</p>
+        </section>
+
+        <section class="prose-section project-section" aria-labelledby="financial-title">
+          <p class="section-number">10–11 · Проект</p><h2 id="financial-title">Алгоритм Financial Ledger</h2>
+          <p>На Level 0 мы постепенно создадим программу для простого учёта денег. Пока у нас нет ни Go, ни файлов, ни базы данных — только задача.</p>
+          <pre class="code-sample" aria-label="Данные Financial Ledger"><code>Доход: 100000 ₽
+Расходы:
+- аренда: 30000 ₽
+- продукты: 15000 ₽
+- транспорт: 5000 ₽</code></pre>
+          <p>Financial Ledger должен показать, сколько денег осталось.</p>
+          <form class="exercise-card choice-exercise" data-choice-exercise data-choice-mode="multiple" data-activity-id="project-data" data-correct="income,rent,food,transport" data-success="Верно. Для расчёта нужны доход и все три расхода." data-error="Выбери только данные, которые действительно участвуют в расчёте остатка.">
+            <div class="exercise-head"><div><p class="small-label">Часть 1</p><h3>Какие данные нужны?</h3></div><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <fieldset><legend>Можно выбрать несколько вариантов</legend><label><input type="checkbox" name="project-data" value="income" /> Доход</label><label><input type="checkbox" name="project-data" value="rent" /> Аренда</label><label><input type="checkbox" name="project-data" value="food" /> Продукты</label><label><input type="checkbox" name="project-data" value="transport" /> Транспорт</label><label><input type="checkbox" name="project-data" value="name" /> Имя пользователя</label><label><input type="checkbox" name="project-data" value="age" /> Возраст пользователя</label><label><input type="checkbox" name="project-data" value="weather" /> Температура воздуха</label></fieldset>
+            <button class="button button-primary" type="submit">Проверить данные</button><p class="exercise-feedback" data-feedback aria-live="polite"></p>
+          </form>
+          <form class="exercise-card" data-open-exercise data-activity-id="project-algorithm" data-min-length="70">
+            <div class="exercise-head"><div><p class="small-label">Часть 2</p><h3>Опиши шаги Financial Ledger</h3></div><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <textarea rows="9" aria-label="Алгоритм Financial Ledger" placeholder="1. Получить доход…" data-save-field></textarea><button class="button button-primary" type="submit">Проверить по критериям</button><p class="exercise-feedback" data-feedback aria-live="polite"></p>
+            <div class="self-check" data-self-check hidden><p><strong>Проверь свой алгоритм:</strong></p><label><input type="checkbox" data-criterion /> Получен доход</label><label><input type="checkbox" data-criterion /> Получены аренда, продукты и транспорт</label><label><input type="checkbox" data-criterion /> Посчитана сумма расходов</label><label><input type="checkbox" data-criterion /> Расходы вычтены из дохода</label><label><input type="checkbox" data-criterion /> Результат показан пользователю</label><button class="button button-secondary" type="button" data-confirm-self-check disabled>Подтвердить самопроверку</button></div>
+          </form>
+          <form class="exercise-card calculation-exercise" data-calculation-exercise data-activity-id="project-calculation">
+            <div class="exercise-head"><div><p class="small-label">Часть 3</p><h3>Посчитай результат</h3></div><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <div class="number-fields"><label>Общие расходы, ₽ <input type="number" name="expenses" inputmode="numeric" /></label><label>Остаток, ₽ <input type="number" name="balance" inputmode="numeric" /></label></div>
+            <button class="button button-primary" type="submit">Проверить расчёт</button><p class="exercise-feedback" data-feedback aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section class="prose-section" aria-labelledby="changed-title">
+          <p class="section-number">12 · Challenge</p><h2 id="changed-title">Требование изменилось</h2>
+          <blockquote class="lesson-quote">Если после всех расходов остаётся мало денег, Financial Ledger должен показать предупреждение.</blockquote>
+          <form class="exercise-card choice-exercise" data-choice-exercise data-activity-id="challenge-choice" data-correct="no" data-success="Верно. Пока слово «мало» не определено, поведение нельзя реализовать точно." data-error="Подумай, сможет ли другой человек однозначно проверить это правило.">
+            <div class="exercise-head"><h3>Можно ли уже реализовать требование точно?</h3><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <fieldset><legend class="sr-only">Выберите да или нет</legend><label><input type="radio" name="challenge" value="yes" /> Да</label><label><input type="radio" name="challenge" value="no" /> Нет</label></fieldset>
+            <button class="button button-primary" type="submit">Проверить ответ</button><p class="exercise-feedback" data-feedback aria-live="polite"></p>
+          </form>
+          <form class="exercise-card" data-open-exercise data-activity-id="challenge-criterion" data-min-length="20">
+            <div class="exercise-head"><h3>Что нужно уточнить?</h3><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <textarea rows="4" aria-label="Уточнение требования" placeholder="Нужно определить…" data-save-field></textarea><button class="button button-primary" type="submit">Отправить ответ</button><p class="exercise-feedback" data-feedback aria-live="polite"></p>
+            <div class="self-check" data-self-check hidden><p><strong>Проверка смысла:</strong></p><label><input type="checkbox" data-criterion /> Я определил конкретную сумму, которая считается маленьким остатком</label><button class="button button-secondary" type="button" data-confirm-self-check disabled>Подтвердить самопроверку</button><p class="solution-note">Пример после попытки: «Если остаток меньше 10 000 ₽, показать предупреждение».</p></div>
+          </form>
+        </section>
+
+        <section class="prose-section" aria-labelledby="done-title">
+          <p class="section-number">13</p><h2 id="done-title">Что мы сейчас сделали</h2><p>Мы ещё не написали ни одной строки Go, но уже выполнили часть работы программиста:</p>
+          <ol class="achievement-list"><li><span>1</span>получили задачу;</li><li><span>2</span>определили нужные данные;</li><li><span>3</span>разбили решение на шаги;</li><li><span>4</span>нашли вычисление;</li><li><span>5</span>обнаружили неоднозначное требование;</li><li><span>6</span>сделали требование точнее.</li></ol>
+          <p>Технологии будут меняться. Этот принцип останется.</p>
+        </section>
+
+        <section class="prose-section" aria-labelledby="tutor-title">
+          <p class="section-number">14 · AI Tutor</p><h2 id="tutor-title">Попроси ИИ проверить ход мысли</h2><p>Используй этот prompt, если не понимаешь условие, сомневаешься в точности алгоритма или хочешь проверить, не потерялся ли шаг.</p>
+          <div class="ai-prompt-card">
+            <div class="ai-prompt-head"><div><p class="small-label">ИИ как преподаватель</p><h3>Проверка без готового решения</h3></div><button class="button button-secondary copy-button" type="button" data-copy-prompt>Копировать prompt</button></div>
+            <pre data-prompt-source>Я прохожу первый урок по программированию.
+
+Я ещё не изучал языки программирования.
+
+Моя задача — научиться превращать обычное условие
+в точную последовательность действий.
+
+Вот условие задачи:
+
+[вставь условие]
+
+Вот мой алгоритм:
+
+[вставь свой алгоритм]
+
+Не решай задачу вместо меня и не пиши код.
+
+Проверь только:
+
+1. Использую ли я все необходимые исходные данные?
+2. Есть ли в моих шагах неоднозначность?
+3. Приводит ли последовательность действий к требуемому результату?
+
+Если есть проблема, сначала укажи только на один проблемный шаг.
+Не давай исправленный алгоритм, пока я сам не попробую его исправить.</pre>
+            <p class="exercise-feedback" data-copy-feedback aria-live="polite"></p><p class="privacy-note align-left">Не вставляй в запрос личные или конфиденциальные данные.</p>
           </div>
         </section>
 
+        <section class="prose-section" aria-labelledby="quiz-title">
+          <p class="section-number">15 · Проверка</p><h2 id="quiz-title">Проверка понимания</h2>
+          <form class="exercise-card quiz-card" data-quiz data-activity-id="knowledge-quiz">
+            <div class="exercise-head"><div><p class="small-label">4 вопроса</p><h3>Выбери лучший ответ</h3></div><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <fieldset data-quiz-question data-correct="B"><legend>1. Что точнее всего описывает программу?</legend><label><input type="radio" name="quiz-1" value="A" /> Текст, который компьютер понимает приблизительно</label><label><input type="radio" name="quiz-1" value="B" /> Последовательность инструкций и правил</label><label><input type="radio" name="quiz-1" value="C" /> Любой текст программиста</label><label><input type="radio" name="quiz-1" value="D" /> Только математические формулы</label></fieldset>
+            <fieldset data-quiz-question data-correct="B"><legend>2. Почему «если денег мало» недостаточно точно?</legend><label><input type="radio" name="quiz-2" value="A" /> Компьютер плохо считает деньги</label><label><input type="radio" name="quiz-2" value="B" /> Слово «мало» не задаёт конкретного правила</label><label><input type="radio" name="quiz-2" value="C" /> Денежные суммы нельзя сравнивать</label><label><input type="radio" name="quiz-2" value="D" /> Нужна база данных</label></fieldset>
+            <fieldset data-quiz-question data-correct="C"><legend>3. Что делать с неоднозначным требованием?</legend><label><input type="radio" name="quiz-3" value="A" /> Выбрать вероятный вариант самому</label><label><input type="radio" name="quiz-3" value="B" /> Игнорировать эту часть</label><label><input type="radio" name="quiz-3" value="C" /> Уточнить правило или критерий</label><label><input type="radio" name="quiz-3" value="D" /> Написать больше кода</label></fieldset>
+            <fieldset data-quiz-question data-correct="B"><legend>4. Что полезнее сделать перед кодом?</legend><label><input type="radio" name="quiz-4" value="A" /> Сразу начать писать синтаксис</label><label><input type="radio" name="quiz-4" value="B" /> Понять данные, результат и шаги</label><label><input type="radio" name="quiz-4" value="C" /> Найти готовый проект</label><label><input type="radio" name="quiz-4" value="D" /> Выбрать архитектурный паттерн</label></fieldset>
+            <button class="button button-primary" type="submit">Проверить все ответы</button><p class="exercise-feedback" data-feedback aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section class="prose-section checkpoint-section" aria-labelledby="checkpoint-title">
+          <p class="section-number">16–18 · Mini-checkpoint</p><h2 id="checkpoint-title">Спроектируй расчёт самостоятельно</h2><p>Исходные данные:</p>
+          <pre class="code-sample" aria-label="Данные mini-checkpoint"><code>Зарплата: 80000 ₽
+Дополнительный доход: 10000 ₽
+
+Аренда: 25000 ₽
+Продукты: 12000 ₽
+Транспорт: 5000 ₽
+Развлечения: 8000 ₽</code></pre>
+          <p>Программа должна показать общий доход, общие расходы и остаток.</p><blockquote class="lesson-quote">Если остаток маленький, показать предупреждение.</blockquote>
+          <form class="exercise-card checkpoint-card" data-checkpoint data-activity-id="mini-checkpoint">
+            <div class="exercise-head"><div><p class="small-label">Итоговое задание</p><h3>Выполни четыре шага</h3></div><span class="activity-state" data-activity-state>Нужно выполнить</span></div>
+            <div class="checkpoint-step"><span>1</span><label for="checkpoint-ambiguity">Какая часть требования неоднозначна?</label><textarea id="checkpoint-ambiguity" name="ambiguity" rows="3" data-save-field></textarea></div>
+            <div class="checkpoint-step"><span>2</span><label for="checkpoint-rule">Предложи точную версию правила</label><textarea id="checkpoint-rule" name="rule" rows="3" placeholder="Если остаток меньше…" data-save-field></textarea></div>
+            <div class="checkpoint-step"><span>3</span><label for="checkpoint-algorithm">Опиши алгоритм</label><textarea id="checkpoint-algorithm" name="algorithm" rows="9" data-save-field></textarea></div>
+            <div class="checkpoint-step"><span>4</span><div><p class="field-label">Рассчитай результат</p><div class="number-fields three-fields"><label>Общий доход, ₽ <input type="number" name="total-income" inputmode="numeric" /></label><label>Общие расходы, ₽ <input type="number" name="total-expenses" inputmode="numeric" /></label><label>Остаток, ₽ <input type="number" name="total-balance" inputmode="numeric" /></label></div></div></div>
+            <button class="button button-primary" type="submit">Проверить checkpoint</button><p class="exercise-feedback" data-feedback aria-live="polite"></p>
+            <div class="checkpoint-criteria"><p class="small-label">Что проверяется</p><ul class="plain-list two-columns"><li>оба источника дохода;</li><li>все четыре расхода;</li><li>общий доход и расходы;</li><li>остаток;</li><li>неоднозначность слова «маленький»;</li><li>конкретный критерий;</li><li>сравнение остатка с границей;</li><li>вывод результата.</li></ul></div>
+            <div class="hint-stack" data-hint-stack><button class="hint-button" type="button" data-show-hint>Показать подсказку</button><p data-hint hidden>Начни не с вычислений: выпиши, что программа получает и что должна показать.</p><p data-hint hidden>Сначала отдельно определи общий доход и общие расходы.</p><p data-hint hidden>Можно ли по числу 15 000 ₽ понять, считается ли остаток маленьким?</p><p data-hint hidden>Уточни правило в форме: «если остаток меньше ___ ₽, показать предупреждение».</p></div>
+          </form>
+          <p class="support-note">Подсказка не делает checkpoint проваленным. Важно, чтобы ты мог объяснить, почему твой алгоритм приводит к результату.</p>
+        </section>
+
+        <section class="prose-section" aria-labelledby="reflection-title">
+          <p class="section-number">19 · Reflection</p><h2 id="reflection-title">Короткая рефлексия</h2><p>Ответы сохраняются только в этом браузере и не блокируют завершение урока.</p>
+          <form class="reflection-card" data-reflection>
+            <label>Почему человек может понять неоднозначную инструкцию, а программе нужно точное правило?<textarea rows="3" name="reflection-1"></textarea></label>
+            <label>Что оказалось сложнее: посчитать результат или точно описать действия?<textarea rows="3" name="reflection-2"></textarea></label>
+            <label>Приведи пример неоднозначного требования из обычной жизни.<textarea rows="3" name="reflection-3"></textarea></label>
+            <button class="button button-secondary" type="submit">Сохранить ответы</button><p class="exercise-feedback" data-feedback aria-live="polite"></p>
+          </form>
+        </section>
+
         <footer class="lesson-completion">
-          <div>
-            <p class="small-label">Урок 1 из 1</p>
-            <h2>Демо-урок пройден</h2>
-            <p>Отметку всегда можно снять и пройти урок ещё раз.</p>
-          </div>
-          <button
-            class="button button-primary completion-button"
-            type="button"
-            aria-pressed="false"
-            data-complete-lesson="module-0-lesson-01"
-          >
-            Завершить урок <span aria-hidden="true">✓</span>
-          </button>
+          <div><p class="small-label">Lesson 0.1</p><h2>Заверши обязательные задания</h2><p data-completion-note>Выполнено 0 из 12. Рефлексия необязательна.</p></div>
+          <button class="button button-primary completion-button" type="button" aria-pressed="false" data-complete-lesson="level-0-module-0-lesson-1" data-gated-completion disabled>Завершить урок <span aria-hidden="true">✓</span></button>
         </footer>
 
-        <nav class="lesson-next" aria-label="Навигация между уроками">
-          <a href="./">
-            <span>
-              <small>Вернуться</small>
-              <strong>К программе Module 0</strong>
-            </span>
-            <span class="round-arrow" aria-hidden="true">→</span>
-          </a>
-        </nav>
+        <section class="lesson-complete-panel" data-completion-panel hidden aria-labelledby="complete-title">
+          <p class="small-label">20 · Lesson complete</p><h2 id="complete-title">Урок завершён</h2><p>Теперь ты умеешь делать первый шаг программирования ещё до написания кода:</p>
+          <ul class="check-list"><li>выделять необходимые данные;</li><li>превращать задачу в последовательность действий;</li><li>замечать неоднозначные требования;</li><li>уточнять правила так, чтобы их можно было проверить.</li></ul>
+        </section>
+        <nav class="lesson-next is-locked" aria-label="Следующий урок"><div><span><small>Следующий урок · скоро</small><strong>Lesson 0.2 — Данные и состояние</strong></span><span class="round-arrow" aria-hidden="true">→</span></div></nav>
       </article>
     </main>
 
-    <footer class="site-footer lesson-footer">
-      <div class="shell footer-inner">
-        <p>Module 0 · Демонстрационная версия</p>
-        <p><span data-current-year></span></p>
-      </div>
-    </footer>
+    <footer class="site-footer lesson-footer"><div class="shell footer-inner"><p>Software Engineering through Go · Module 0</p><p><span data-current-year></span></p></div></footer>
   </body>
 </html>

@@ -3,7 +3,7 @@
 
   const progressKey = "education-course-progress-v1";
   const lastVisitedKey = "education-course-last-visited-v1";
-  const demoLessonId = "module-0-lesson-01";
+  const firstLessonId = "level-0-module-0-lesson-1";
 
   function readCompletedLessons() {
     try {
@@ -43,8 +43,8 @@
 
   function updateCourseProgress() {
     const completedLessons = readCompletedLessons();
-    const lessonIsComplete = completedLessons.has(demoLessonId);
-    const lessonWasVisited = readLastVisitedLesson() === demoLessonId;
+    const lessonIsComplete = completedLessons.has(firstLessonId);
+    const lessonWasVisited = readLastVisitedLesson() === firstLessonId;
     const percentage = lessonIsComplete ? 100 : 0;
 
     document.querySelectorAll("[data-progress-value]").forEach(function (element) {
@@ -59,11 +59,11 @@
       element.setAttribute("aria-valuenow", String(percentage));
     });
 
-    document.querySelectorAll('[data-lesson-item="' + demoLessonId + '"]').forEach(function (element) {
+    document.querySelectorAll('[data-lesson-item="' + firstLessonId + '"]').forEach(function (element) {
       element.classList.toggle("is-complete", lessonIsComplete);
     });
 
-    document.querySelectorAll('[data-lesson-state="' + demoLessonId + '"]').forEach(function (element) {
+    document.querySelectorAll('[data-lesson-state="' + firstLessonId + '"]').forEach(function (element) {
       if (lessonIsComplete) {
         element.textContent = "Завершён";
       } else if (lessonWasVisited) {
@@ -79,7 +79,7 @@
 
     document.querySelectorAll("[data-progress-message]").forEach(function (element) {
       element.textContent = lessonIsComplete
-        ? "Готово — демонстрационный урок завершён."
+        ? "Готово — первый урок завершён."
         : lessonWasVisited
           ? "Продолжайте с того места, где остановились."
           : "Можно начинать в удобном темпе.";
@@ -87,10 +87,10 @@
 
     document.querySelectorAll("[data-continue-link]").forEach(function (element) {
       element.firstChild.textContent = lessonIsComplete
-        ? "Повторить демо-урок "
+        ? "Повторить Lesson 0.1 "
         : lessonWasVisited
-          ? "Продолжить демо-урок "
-          : "Начать демо-урок ";
+          ? "Продолжить Lesson 0.1 "
+          : "Начать Lesson 0.1 ";
     });
 
     document.querySelectorAll("[data-complete-lesson]").forEach(function (button) {
