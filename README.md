@@ -2,7 +2,7 @@
 
 Первая версия сайта с главной страницей, обзором Module 0 и демонстрационным уроком. Сайт работает на чистых HTML, CSS и JavaScript: сборка и установка зависимостей не нужны.
 
-**Сайт:** [anton415.github.io/education-course](https://anton415.github.io/education-course/)
+**Сайт:** [serdyuchenko.com/education-course](https://serdyuchenko.com/education-course/)
 
 ## Что уже есть
 
