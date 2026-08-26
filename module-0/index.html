@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Module 0 — программа стартового модуля учебного курса."
+    />
+    <meta name="theme-color" content="#173f35" />
+    <title>Module 0 · Учебный курс</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="../" aria-label="Учебный курс — главная">
+          <span class="brand-mark" aria-hidden="true">0→</span>
+          <span>Учебный курс</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          data-nav-toggle
+        >
+          <span class="sr-only">Открыть меню</span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="primary-nav" id="primary-navigation" aria-label="Основная навигация" data-nav>
+          <a href="../">Главная</a>
+          <a class="is-current" href="./" aria-current="page">Module 0</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <div class="shell module-page">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="../">Главная</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Module 0</span>
+        </nav>
+
+        <section class="module-hero" aria-labelledby="module-title">
+          <div>
+            <p class="eyebrow"><span></span> Стартовый модуль</p>
+            <h1 id="module-title">Module 0</h1>
+            <p class="module-lead">
+              Каркас модуля уже готов. Сейчас в нём один демонстрационный урок,
+              на месте которого появятся ваши реальные материалы.
+            </p>
+          </div>
+          <div class="module-progress-card">
+            <div class="module-progress-head">
+              <span>Прогресс модуля</span>
+              <strong data-progress-value>0%</strong>
+            </div>
+            <div class="progress" aria-label="Прогресс Module 0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-progress-bar>
+              <span class="progress-fill" data-progress-fill></span>
+            </div>
+            <p data-progress-message>Можно начинать в удобном темпе.</p>
+          </div>
+        </section>
+
+        <section class="module-layout" aria-labelledby="lessons-title">
+          <div class="lessons-column">
+            <div class="content-heading">
+              <div>
+                <p class="small-label">Содержание</p>
+                <h2 id="lessons-title">Уроки модуля</h2>
+              </div>
+              <span class="lesson-count">1 урок</span>
+            </div>
+
+            <ol class="lesson-list">
+              <li>
+                <a class="lesson-card" href="lesson-01.html" data-lesson-item="module-0-lesson-01">
+                  <span class="lesson-index" aria-hidden="true">01</span>
+                  <span class="lesson-info">
+                    <span class="lesson-kicker">Демо · 5 минут</span>
+                    <strong>Демонстрационный урок</strong>
+                    <span>Посмотрите, как устроена страница урока и отметка о завершении.</span>
+                  </span>
+                  <span class="lesson-action">
+                    <span data-lesson-state="module-0-lesson-01">Не начат</span>
+                    <span class="round-arrow" aria-hidden="true">→</span>
+                  </span>
+                </a>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="module-aside">
+            <div class="aside-card aside-accent">
+              <p class="small-label">Следующий шаг</p>
+              <h2>Перенести ваш контент</h2>
+              <p>
+                Когда материалы Module 0 появятся в проекте, демо-урок можно
+                заменить реальными текстами и добавить нужное число страниц.
+              </p>
+            </div>
+            <div class="aside-card">
+              <p class="small-label">В этой версии</p>
+              <ul class="check-list">
+                <li>Адаптивный интерфейс</li>
+                <li>Прогресс в браузере</li>
+                <li>Готовность к GitHub Pages</li>
+              </ul>
+            </div>
+          </aside>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="brand brand-footer" href="../">
+          <span class="brand-mark" aria-hidden="true">0→</span>
+          <span>Учебный курс</span>
+        </a>
+        <p>Первая версия · <span data-current-year></span></p>
+      </div>
+    </footer>
+  </body>
+</html>

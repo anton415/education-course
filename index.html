@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Учебный сайт курса: программа, уроки и прогресс обучения."
+    />
+    <meta name="theme-color" content="#173f35" />
+    <title>Учебный курс · Module 0</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="./" aria-label="Учебный курс — главная">
+          <span class="brand-mark" aria-hidden="true">0→</span>
+          <span>Учебный курс</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          data-nav-toggle
+        >
+          <span class="sr-only">Открыть меню</span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-navigation" aria-label="Основная навигация" data-nav>
+          <a class="is-current" href="./" aria-current="page">Главная</a>
+          <a href="module-0/">Module 0</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Первый шаг уже готов</p>
+          <h1 id="hero-title">Учиться проще, когда виден следующий шаг.</h1>
+          <p class="hero-lead">
+            Это первая версия учебной платформы: спокойный интерфейс, понятная
+            программа и уроки без лишнего шума.
+          </p>
+          <div class="button-row">
+            <a class="button button-primary" href="module-0/lesson-01.html" data-continue-link>
+              Начать демо-урок <span aria-hidden="true">→</span>
+            </a>
+            <a class="button button-secondary" href="#program">Посмотреть программу</a>
+          </div>
+          <ul class="hero-facts" aria-label="Особенности курса">
+            <li><strong>1</strong><span>модуль в MVP</span></li>
+            <li><strong>5 мин</strong><span>на демо-урок</span></li>
+            <li><strong>∞</strong><span>свой темп</span></li>
+          </ul>
+        </div>
+
+        <aside class="path-card" aria-label="Прогресс обучения">
+          <div class="path-card-top">
+            <div>
+              <p class="small-label">Ваш путь</p>
+              <p class="path-title">Module 0</p>
+            </div>
+            <span class="progress-number" data-progress-value>0%</span>
+          </div>
+          <div class="progress" aria-label="Прогресс Module 0" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-progress-bar>
+            <span class="progress-fill" data-progress-fill></span>
+          </div>
+          <ol class="path-steps">
+            <li class="is-active" data-lesson-item="module-0-lesson-01">
+              <span class="step-marker" aria-hidden="true">01</span>
+              <span>
+                <strong>Демонстрационный урок</strong>
+                <small data-lesson-state="module-0-lesson-01">Не начат</small>
+              </span>
+            </li>
+            <li class="is-muted">
+              <span class="step-marker" aria-hidden="true">+</span>
+              <span>
+                <strong>Ваши материалы</strong>
+                <small>Добавим следующим шагом</small>
+              </span>
+            </li>
+          </ol>
+          <p class="privacy-note">Прогресс хранится только в этом браузере.</p>
+        </aside>
+      </section>
+
+      <section class="section shell" id="program" aria-labelledby="program-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> Программа</p>
+            <h2 id="program-title">Начинаем с Module 0</h2>
+          </div>
+          <p>
+            Пока здесь демонстрационный контент. Реальные названия и тексты
+            можно будет перенести в эту структуру без изменения дизайна.
+          </p>
+        </div>
+
+        <article class="module-card">
+          <div class="module-number" aria-hidden="true">00</div>
+          <div class="module-content">
+            <div class="module-meta">
+              <span class="pill pill-accent">MVP</span>
+              <span>1 демо-урок</span>
+              <span>≈ 5 минут</span>
+            </div>
+            <h3>Module 0</h3>
+            <p>
+              Стартовая точка курса и образец того, как будут выглядеть уроки,
+              заметки, задания и навигация между материалами.
+            </p>
+            <a class="text-link" href="module-0/">
+              Открыть модуль <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div class="module-status" aria-label="Статус модуля">
+            <span class="status-dot"></span>
+            <span data-module-state>Можно начать</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="section section-soft" aria-labelledby="principles-title">
+        <div class="shell">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow"><span></span> Основа</p>
+              <h2 id="principles-title">Ничего лишнего</h2>
+            </div>
+          </div>
+          <div class="principles-grid">
+            <article>
+              <span class="principle-icon" aria-hidden="true">01</span>
+              <h3>Ясная структура</h3>
+              <p>Модуль, урок, следующий шаг — всё находится с первого взгляда.</p>
+            </article>
+            <article>
+              <span class="principle-icon" aria-hidden="true">02</span>
+              <h3>Удобное чтение</h3>
+              <p>Комфортная ширина текста и адаптация для телефона и компьютера.</p>
+            </article>
+            <article>
+              <span class="principle-icon" aria-hidden="true">03</span>
+              <h3>Сохранение прогресса</h3>
+              <p>Завершённый урок запоминается автоматически в вашем браузере.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="brand brand-footer" href="./">
+          <span class="brand-mark" aria-hidden="true">0→</span>
+          <span>Учебный курс</span>
+        </a>
+        <p>Первая версия · <span data-current-year></span></p>
+      </div>
+    </footer>
+  </body>
+</html>

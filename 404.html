@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173f35" />
+    <title>Страница не найдена · Учебный курс</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        padding: 24px;
+        display: grid;
+        place-items: center;
+        color: #17231f;
+        background: #f6f5ef;
+        font: 16px/1.6 "Avenir Next", Avenir, "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+      main {
+        width: min(100%, 650px);
+        padding: clamp(32px, 8vw, 64px);
+        text-align: center;
+        background: #fff;
+        border: 1px solid #d9ddd5;
+        border-radius: 30px;
+        box-shadow: 0 24px 70px rgba(23, 35, 31, 0.11);
+      }
+      span {
+        color: #2e725f;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: .18em;
+      }
+      h1 {
+        margin: 12px 0 18px;
+        font: 500 clamp(44px, 10vw, 72px)/1.05 Georgia, "Times New Roman", serif;
+        letter-spacing: -.04em;
+      }
+      p { margin: 0 0 28px; color: #42514c; }
+      a {
+        min-height: 50px;
+        padding: 13px 20px;
+        display: inline-flex;
+        align-items: center;
+        color: #fff;
+        background: #173f35;
+        border-radius: 12px;
+        font-weight: 750;
+        text-decoration: none;
+      }
+      a:focus-visible { outline: 3px solid #f5c95f; outline-offset: 4px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span>ОШИБКА 404</span>
+      <h1>Такой страницы пока нет</h1>
+      <p>Возможно, урок переместился или ссылка была набрана с ошибкой.</p>
+      <a id="home-link" href="./">Вернуться на главную</a>
+    </main>
+    <script>
+      (function () {
+        var pathParts = window.location.pathname.split("/").filter(Boolean);
+        var isGitHubHost = window.location.hostname.endsWith("github.io");
+        var isProjectSite = isGitHubHost && pathParts.length > 1;
+        var basePath = isProjectSite ? "/" + pathParts[0] + "/" : "/";
+        document.getElementById("home-link").href = basePath;
+      })();
+    </script>
+  </body>
+</html>

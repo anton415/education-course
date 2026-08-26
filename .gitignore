@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+
+# Local ChatGPT project context; not part of the public course site.
+AGENTS.md
+sources/
